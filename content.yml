@@ -756,3 +756,16 @@ journal:
       - Matt Pettineo
     links:
       article: https://therealmjp.github.io/posts/sss-intro
+
+  - title: Paul's Online Notes
+    authors:
+      - Paul Dawkins
+    links:
+      website: https://tutorial.math.lamar.edu
+
+  - title: Practical, Efficient Render Graphs
+    year: 2026
+    authors:
+      - Patrick
+    links:
+      article: https://ipotrick.github.io/site/blogs/practical-efficient-rendergraphs
