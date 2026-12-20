@@ -769,3 +769,13 @@ journal:
       - Patrick
     links:
       article: https://ipotrick.github.io/site/blogs/practical-efficient-rendergraphs
+
+  - title: A Survey of Real-Time Hard Shadow Mapping Methods
+    year: 2011
+    authors:
+      - Daniel Scherzer
+      - Michael Wimmer
+      - Werner Purgathofer
+    links:
+      paper: https://cg.tuwien.ac.at/research/publications/2011/scherzer2011d
+      pdf: https://cg.tuwien.ac.at/research/publications/2011/scherzer2011d/scherzer2011d-pdf.pdf
